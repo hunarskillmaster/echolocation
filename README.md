@@ -2,7 +2,7 @@
 
 > *You can't see anything until you make a sound. Unfortunately, neither can the things hunting you.*
 
-**Echolocation** is a sound-based horror and mystery game I built for Hack Club's **#3AM** event. The idea was simple: what if you were trapped in a world where you couldn't see anything, and the only way to understand your surroundings was by making noise?
+**Echolocation** is a sound-based horror and mystery game. The idea was simple: what if you were trapped in a world where you couldn't see anything, and the only way to understand your surroundings was by making noise?
 
 The entire game takes place in complete darkness. There are no lights, no minimap, and no visible paths to follow. You have to send out sonar pulses to reveal the walls and objects around you. But there's a catch: the sounds you make can also attract whatever is lurking in the dark.
 
